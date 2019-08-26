@@ -11,6 +11,7 @@
 
 [pr14]:https://github.com/PyAr/pyafipws/pull/14
 * Change dependency m2crypto for [cryptography][pyca]:
+
     * Module [wsaa.py][wsaa]
     * Update [requirement.txt][requires]
 
@@ -22,6 +23,7 @@
 the requirements.txt installation:
 
     * [setup.py][setup]
+
     Commit
     * Setup: Agrego dependencias[`f751fe2`][dep-setup]
 
@@ -32,7 +34,7 @@ the requirements.txt installation:
 
     * [Desarrollo y pruebas][travis]    
     * [Travis file][file-travis]
-    * [file to use travis with certs][build-travis]
+    * [File to use travis with certs][build-travis]
 
     Last commit:
 
@@ -43,7 +45,8 @@ the requirements.txt installation:
 [build-travis]:https://github.com/PyAr/pyafipws/blob/gsoc-2019-final/tests/build-travis.py
     
 * Tests
-    * [tests performed][tests]
+
+    * [Tests performed][tests]
     * Results:
     
         * wscot.py : SSLError- Arba web service testing would not be working.
@@ -87,13 +90,14 @@ flask+spyne.
 [zeep]:https://python-zeep.readthedocs.io/en/master/
 
 ---
-Work done
+Work done:
+----------
 
-[gsoc-2019-final][2019]
+* [gsoc-2019-final][2019]
 
-[compare branchs initial py3k with gsoc-2019-final][compare]
+* [compare branchs initial py3k with gsoc-2019-final][compare]
 
-[All commits][ac]
+* [all commits][ac]
 
 
 [travis]:https://travis-ci.org/NicolasSandoval/pyafipws/branches
